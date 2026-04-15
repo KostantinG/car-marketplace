@@ -29,6 +29,24 @@ export default function AddCar() {
     console.log("New car:", newCar);
     alert("Car added successfully!");
   }
+  function handleSubmit(e) {
+    e.preventDefault();
+  
+    fetch("http://localhost:3001/cars", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        ...formData,
+        brand: "Audi",
+      }),
+    })
+      .then((res) => res.json())
+      .then(() => {
+        alert("Car added!");
+      });
+  }
 
   return (
     <div style={styles.page}>

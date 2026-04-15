@@ -1,47 +1,19 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import CarCard from "../components/CarCard";
 
 export default function Home() {
+  const [cars, setCars] = useState([]);
   const [search, setSearch] = useState("");
 
-  const cars = [
-    {
-      id: 1,
-      brand: "Audi",
-      model: "A4",
-      year: 2019,
-      price: 24500,
-      mileage: 120000,
-      fuel: "Diesel",
-      image:
-        "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=80",
-    },
-    {
-      id: 2,
-      brand: "Audi",
-      model: "A6",
-      year: 2020,
-      price: 33000,
-      mileage: 90000,
-      fuel: "Petrol",
-      image:
-        "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80",
-    },
-    {
-      id: 3,
-      brand: "Audi",
-      model: "Q7",
-      year: 2018,
-      price: 38000,
-      mileage: 150000,
-      fuel: "Diesel",
-      image:
-        "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=80",
-    },
-  ];
+  useEffect(() => {
+    fetch("http://localhost:3001/cars")
+      .then((res) => res.json())
+      .then((data) => setCars(data))
+      .catch((error) => console.log("Error fetching cars:", error));
+  }, []);
 
   const filteredCars = cars.filter((car) =>
-    car.model.toLowerCase().includes(search.toLowerCase())
+    `${car.brand} ${car.model}`.toLowerCase().includes(search.toLowerCase())
   );
 
   return (

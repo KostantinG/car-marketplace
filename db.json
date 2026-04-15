@@ -1,7 +1,7 @@
 {
   "cars": [
     {
-      "id": 1,
+      "id": "1",
       "brand": "Audi",
       "model": "A4",
       "year": 2019,
@@ -12,7 +12,7 @@
       "description": "Well maintained Audi A4 in excellent condition."
     },
     {
-      "id": 2,
+      "id": "2",
       "brand": "Audi",
       "model": "A6",
       "year": 2020,
@@ -23,7 +23,7 @@
       "description": "Luxury Audi A6 with full equipment."
     },
     {
-      "id": 3,
+      "id": "3",
       "brand": "Audi",
       "model": "Q7",
       "year": 2018,
@@ -32,7 +32,19 @@
       "fuel": "Diesel",
       "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7",
       "description": "Spacious Audi Q7 perfect for families."
+    },
+    {
+      "model": "Audi A3",
+      "year": "2017",
+      "price": "14000",
+      "mileage": "170000",
+      "fuel": "Petrol",
+      "image": "https://cdn.motor1.com/images/mgl/78MwW/s1/2017-audi-a3-review.jpg",
+      "description": "pali vozi odma na mesto",
+      "brand": "Audi",
+      "id": "4NthhYdB6UE"
     }
   ],
-  "users": []
+  "users": [],
+  "$schema": "./node_modules/json-server/schema.json"
 }

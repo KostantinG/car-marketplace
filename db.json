@@ -8,7 +8,7 @@
       "price": 24500,
       "mileage": 120000,
       "fuel": "Diesel",
-      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e",
+      "image": "https://fls-9f4dec40-8472-4f30-bba4-a710dc2385f7.laravel.cloud/vehicle-images/4015/7a8de23f-be5a-4c07-ad93-984044ad8465.jpg",
       "description": "Well maintained Audi A4 in excellent condition."
     },
     {
@@ -19,7 +19,7 @@
       "price": 33000,
       "mileage": 90000,
       "fuel": "Petrol",
-      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70",
+      "image": "https://fls-9f4dec40-8472-4f30-bba4-a710dc2385f7.laravel.cloud/vehicle-images/4156/alt_68c053ac-50f7-4d36-98af-3f7ae8e35b8a.jpg",
       "description": "Luxury Audi A6 with full equipment."
     },
     {
@@ -30,7 +30,7 @@
       "price": 38000,
       "mileage": 150000,
       "fuel": "Diesel",
-      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7",
+      "image": "https://fls-9f4dec40-8472-4f30-bba4-a710dc2385f7.laravel.cloud/vehicle-images/4200/36c74d91-dbd7-48fe-a142-20c6071979d0.jpg",
       "description": "Spacious Audi Q7 perfect for families."
     },
     {
@@ -39,12 +39,31 @@
       "price": "14000",
       "mileage": "170000",
       "fuel": "Petrol",
-      "image": "https://cdn.motor1.com/images/mgl/78MwW/s1/2017-audi-a3-review.jpg",
+      "image": "https://fls-9f4dec40-8472-4f30-bba4-a710dc2385f7.laravel.cloud/vehicle-images/3517/alt_d5b4d3ee-eb47-49b1-8f1c-1df024e045ce.jpg ",
       "description": "pali vozi odma na mesto",
       "brand": "Audi",
       "id": "4NthhYdB6UE"
     }
   ],
-  "users": [],
+  "users": [
+    {
+      "name": "Kostantin Gjozev",
+      "email": "gjozevkostantin@gmail.com",
+      "password": "Cars123",
+      "id": "eMSE5KdiJ8I"
+    },
+    {
+      "name": "wefrwq",
+      "email": "hah@gmail.com",
+      "password": "123",
+      "id": "QJy9-Jl6fB0"
+    },
+    {
+      "name": "Petar Gjozev",
+      "email": "kostantingozev3373@gmail.com",
+      "password": "1234",
+      "id": "uMXXOSKxS7g"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

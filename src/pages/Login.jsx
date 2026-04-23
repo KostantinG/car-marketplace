@@ -1,10 +1,12 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 export default function Login() {
   const [formData, setFormData] = useState({
     email: "",
     password: "",
   });
+  const navigate = useNavigate();
 
   function handleChange(e) {
     setFormData({
@@ -15,8 +17,33 @@ export default function Login() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    console.log("Login data:", formData);
-    alert("Login submitted!");
+
+    fetch("http://localhost:3001/users")
+      .then((res) => res.json())
+      .then((users) => {
+        const foundUser = users.find(
+          (user) =>
+            user.email === formData.email && user.password === formData.password
+        );
+
+        if (foundUser) {
+          console.log("Logged in user:", foundUser);
+          localStorage.setItem("user", JSON.stringify(foundUser));
+          window.dispatchEvent(new Event("authChanged"));
+          alert("Login successful!");
+          setFormData({
+            email: "",
+            password: "",
+          });
+          navigate("/");
+        } else {
+          alert("Invalid email or password");
+        }
+      })
+      .catch((error) => {
+        console.error("Error logging in:", error);
+        alert("Failed to login.");
+      });
   }
 
   return (

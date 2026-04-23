@@ -11,8 +11,7 @@ export default function CarCard({ car }) {
         <p>Year: {car.year}</p>
         <p>Fuel: {car.fuel}</p>
         <p>Mileage: {car.mileage} km</p>
-        <h2>€{car.price}</h2>
-
+        <h2 style={{ color: "black" }}>€{car.price}</h2>
         <p>{car.description}</p>
 
         <button style={styles.button}>View Details</button>

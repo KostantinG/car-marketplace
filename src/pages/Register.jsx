@@ -23,8 +23,32 @@ export default function Register() {
       return;
     }
 
-    console.log("Register data:", formData);
-    alert("Register submitted!");
+    fetch("http://localhost:3001/users", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        name: formData.name,
+        email: formData.email,
+        password: formData.password,
+      }),
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        console.log("Saved user:", data);
+        alert("Register submitted!");
+        setFormData({
+          name: "",
+          email: "",
+          password: "",
+          confirmPassword: "",
+        });
+      })
+      .catch((error) => {
+        console.error("Error saving user:", error);
+        alert("Failed to register user.");
+      });
   }
 
   return (
